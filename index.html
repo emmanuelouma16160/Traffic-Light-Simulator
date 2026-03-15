@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Light Simulator</title>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+    <h1>SAFETY IS OUR PRIORITY</h1>
+    <!-- explaning what traffic light simulator is -->
+    <P>
+        A traffic light simulator is a digital model that
+         simulates how traffic signals operate at road intersections.
+        </P><br><br>
+
+    <h2>TAKE NOTE</h2>
+    <ol>
+        <!--explaining the colors-->
+        <li>RED = STOP!</li>
+        <li>YELLOW = GET READY TO STOP</li>
+        <li>GREEN = GO</li>
+    </ol><br><br>
+        <div class="traffic-container">
+
+    <div id="red" class="light">STOP!</div>
+    <div id="yellow" class="light">SLOW</div>
+    <div id="green" class="light">GO</div>
+
+</div>
+
+<!-- buttons for controling the traffic light simulator -->
+<div class="controls">
+
+<button onclick="startTraffic()">Start</button>
+<button onclick="stopTraffic()">Stop</button>
+<button onclick="resetTraffic()">Reset</button>
+
+</div>
+
+<Script src="script.js"></Script>
+
+    
+</body>
+</html>
